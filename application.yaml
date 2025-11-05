@@ -15,7 +15,7 @@ spec:
     namespace: hello
   syncPolicy:
     syncOptions:
-    - CreateNamepace=true
+    - CreateNamespace=true
 
     automated:
       selfHeal: true
